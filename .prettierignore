@@ -1,0 +1,9 @@
+node_modules
+.turbo
+.next
+dist
+build
+.cache
+.vite
+out
+*.lock
